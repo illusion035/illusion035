@@ -6,10 +6,6 @@
 - Designing clean and user-friendly web interfaces  
 - Exploring new technologies and improving my skills
 
-🌱 **I’m currently learning:**  
-- TailwindCSS
-- Game plugin scripting and modding
-
 💞️ **I’m looking to collaborate on:**  
 - Web development projects  
 - Game modding or plugin creation for CS2/CS 1.6  
