@@ -1,2 +1,2 @@
-# CODESTRIKE.STORE OWNER
+# CODESTRIKE.STORE - CEO & FOUNDER
 https://codestrike.store
